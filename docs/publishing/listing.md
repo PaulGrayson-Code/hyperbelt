@@ -4,8 +4,6 @@
 
 Six new tiers of conveyor belt and lift, built on the game's Mk.6 with their own lights, plus the Flux, whose speed you type into each run. You set how fast each tier runs in every save, from 1,200 up to 120,000 items a minute (240,000 on the Flux), and nothing gets lost on the way.
 
-<a target="_blank" href="https://i.imgur.com/UaLnggQ.jpeg"><img alt="A Hyperbelt Mk.3 measured at 120,000 items a minute" src="https://i.imgur.com/UaLnggQ.jpeg" width="860"></a>
-
 <img alt="A Hyperbelt Flux running at 240,000 items a minute" src="https://raw.githubusercontent.com/josh-tf/hyperbelt/main/docs/media/flux-240k.jpg" width="860">
 
 ## What you get
@@ -20,6 +18,8 @@ Six new tiers of conveyor belt and lift, built on the game's Mk.6 with their own
 
 - **Six tiers of belt and lift**, each with its own speed slider in pause menu > Session Settings, kept per save.
 - **The Flux:** use a placed one and type in a speed, up to 240,000 a minute, for its whole run.
+- **Hyperlifts up to 1,000 m tall** in a single piece. The game's own lifts stop at about 48 m.
+- **Change a tier's speed at any time.** Every belt of that tier follows, unless you turn on **Belts keep the speed they were placed with**.
 
 Unlocks through the **Hyperbelt** research tree in the MAM.
 
@@ -36,8 +36,12 @@ Hyperbelt does neither. It steps only the fast belts and the buildings on their 
 ## Quick start
 
 1. Research **Hyperbelt Mk.1** in the MAM.
-2. Build a Hyperbelt or Hyperlift from the build menu: they have their own **Hyperbelts** and **Hyperlifts** sections, after Conveyor Belts and Conveyor Lifts. Prefer them in one place? Pause menu > **Mods** > **Hyperbelt** > **Show in the Hyper build menu tab** moves them to their own **Hyper** tab, shared with Hyperpipes and Hyperspawner when installed.
+2. Build a Hyperbelt or Hyperlift from the build menu's **Hyperbelts** and **Hyperlifts** sections.
 3. Turn a tier up or down in pause menu > **Session Settings**.
+
+Prefer one place for them all? Turn on **Show in the Hyper build menu tab** in pause menu > **Mods** > **Hyperbelt**. It's shared with Hyperpipes and Hyperspawner.
+
+## Speeds and costs
 
 | Tier | Default speed | Research (MAM) | Belt (lift costs double) |
 | --- | --- | --- | --- |
@@ -63,7 +67,10 @@ Got an idea for a mod? Email me at `satisfactory (at) josh.tf` and I'll look int
 
 ## See also
 
-**[Teleport Logistics](https://ficsit.app/mod/TeleportLogistics)** ([GitHub](https://github.com/josh-tf/teleport-logistics)): send items and fluids between distant factories over named routes, and travel between your outposts.
+- **[Hyperpipes](https://ficsit.app/mod/Hyperpipes)**: six tiers of pipe plus the Flux, up to 60,000 m³ of fluid a minute.
+- **[Teleport Logistics](https://ficsit.app/mod/TeleportLogistics)**: send items and fluids between distant factories, and travel between your outposts.
+- **[Hypertweaks](https://ficsit.app/mod/Hypertweaks)**: 27 quality of life settings, all off until you change one.
+- **[Hyperspawner](https://ficsit.app/mod/Hyperspawner)**: item and fluid spawners and sinks, for testing.
 
 ## Credits
 
