@@ -35,6 +35,15 @@ for tier in TIERS:
 # assets/derived), and the small textures for those lights (scripts/make-model.py).
 from pathlib import Path
 
+
+def table_text(key):
+    """Translatable text from the string table Hyperbelt.cpp registers; a plain Python string would stay English."""
+    text = unreal.TextLibrary.text_from_string_table("Hyperbelt", key)
+    if not text.is_from_string_table() or "MISSING" in str(text):
+        raise RuntimeError("No string table entry " + key)
+    return text
+
+
 assets = Path(__file__).resolve().parents[1] / "assets"
 
 
@@ -333,10 +342,9 @@ size.set_editor_property("x", 256.0)
 size.set_editor_property("y", 256.0)
 brush.set_editor_property("image_size", size)
 tree_defaults.set_editor_property("mResearchTreeIcon", brush)
-for name, text in (("mDisplayName", "Hyperbelt"), ("mPreUnlockDisplayName", "Hyperbelt"),
-                   ("mPreUnlockDescription", "Conveyor belts and lifts far faster than Mk.6."),
-                   ("mPostUnlockDescription", "Conveyor belts and lifts far faster than Mk.6. Speeds are set per save under Session Settings in the pause menu.")):
-    tree_defaults.set_editor_property(name, text)
+for name, key in (("mDisplayName", "ResearchTree"), ("mPreUnlockDisplayName", "ResearchTree"),
+                  ("mPreUnlockDescription", "ResearchTreeBefore"), ("mPostUnlockDescription", "ResearchTreeAfter")):
+    tree_defaults.set_editor_property(name, table_text(key))
 unreal.BlueprintEditorLibrary.compile_blueprint(tree)
 if not unreal.EditorAssetLibrary.save_loaded_asset(tree):
     raise RuntimeError("Could not save the research tree")

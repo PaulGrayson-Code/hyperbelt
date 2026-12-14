@@ -61,6 +61,7 @@
 #include "FGResearchTree.h"
 #include "GameFramework/GameModeBase.h"
 #include "Kismet/GameplayStatics.h"
+#include "Internationalization/StringTableRegistry.h"
 #include "Modules/ModuleManager.h"
 #include "Patching/NativeHookManager.h"
 #include "Hologram/FGConveyorLiftHologram.h"
@@ -79,7 +80,20 @@
 #endif
 
 DEFINE_LOG_CATEGORY_STATIC(LogHyperbelt, Log, All);
-IMPLEMENT_MODULE(FDefaultGameModuleImpl, Hyperbelt)
+// Text that make-assets.py puts in assets. Python can only give an asset fixed English or a string table entry,
+// so it names these, and they are translated with the rest.
+class FHyperbeltModule : public FDefaultGameModuleImpl
+{
+    virtual void StartupModule() override
+    {
+        LOCTABLE_NEW("Hyperbelt", "Hyperbelt");
+        LOCTABLE_SETSTRING("Hyperbelt", "ResearchTree", "Hyperbelt");
+        LOCTABLE_SETSTRING("Hyperbelt", "ResearchTreeBefore", "Conveyor belts and lifts far faster than Mk.6.");
+        LOCTABLE_SETSTRING("Hyperbelt", "ResearchTreeAfter", "Conveyor belts and lifts far faster than Mk.6. Speeds are set per save under Session Settings in the pause menu.");
+    }
+    virtual void ShutdownModule() override { FStringTableRegistry::Get().UnregisterStringTable("Hyperbelt"); }
+};
+IMPLEMENT_MODULE(FHyperbeltModule, Hyperbelt)
 
 // Friend of AFGConveyorLiftHologram (Config/AccessTransformers.ini): its height cap is a private, non-reflected field.
 class FHyperliftHeight

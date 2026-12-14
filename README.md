@@ -55,6 +55,8 @@ The banner and logo in `docs/media` come from `scripts/make-media.py` (renders) 
 
 [Belt and lift models](docs/lift-models.md) · [Research notes](research/README.md)
 
+`translations/` holds the text of the mod, one `.po` file per language. English comes from the source, so change it there and run `python3 scripts/localize.py`. To add a language, copy `en.po` to its code (`de.po`, `pt-BR.po`) and translate each `msgstr`. The build compiles them into the mod.
+
 ## Credits
 
 Belt and lift models are the game's own Mk.6 parts with per-tier lights. The Flux speed window uses [SFUIKIT](https://github.com/deantendo/sfuikit) artwork by Deantendo and Treelo (CC BY-SA 4.0, [notice](Hyperbelt/Resources/SFUIKIT-NOTICE.md)). Satisfactory and FICSIT belong to Coffee Stain.
