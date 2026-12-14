@@ -37,6 +37,15 @@ A belt chain at or below the vanilla Mk.6's 1,200 a minute runs exactly as the g
 
 Use the same mod version on host and clients, and keep a backup of saves you test with.
 
+## Help translate
+
+Versions after 0.11.0 follow your game's language. Hyperbelt comes in English, German, French, Italian, Spanish, Brazilian Portuguese, Polish, Russian, Ukrainian, Japanese, Korean, and Simplified and Traditional Chinese.
+
+The translations are AI-made, so some lines may sound wrong. Fixes and new languages are welcome:
+
+- **On GitHub:** edit your language's file in [translations](https://github.com/josh-tf/hyperbelt/tree/main/translations) and open a pull request. For a new language, copy `en.po` and fill in each `msgstr`.
+- **By email:** send the English line and your better version to `satisfactory (at) josh.tf`.
+
 ## See also
 
 - **[Hyperpipes](https://ficsit.app/mod/Hyperpipes)** ([GitHub](https://github.com/josh-tf/hyperpipes)): six tiers of pipe plus the Flux, up to 60,000 m³ of fluid a minute.

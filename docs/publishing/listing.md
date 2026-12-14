@@ -65,6 +65,15 @@ Built for Satisfactory 1.2.6 (CL520140) with SML 3.12.1. Windows client, plus Wi
 
 Got an idea for a mod? Email me at `satisfactory (at) josh.tf` and I'll look into it.
 
+## Help translate
+
+Versions after 0.11.0 follow your game's language. Hyperbelt comes in English, German, French, Italian, Spanish, Brazilian Portuguese, Polish, Russian, Ukrainian, Japanese, Korean, and Simplified and Traditional Chinese.
+
+The translations are AI-made, so some lines may sound wrong. Fixes and new languages are welcome:
+
+- **On GitHub:** edit your language's file in [translations](https://github.com/josh-tf/hyperbelt/tree/main/translations) and open a pull request. For a new language, copy `en.po` and fill in each `msgstr`.
+- **By email:** send the English line and your better version to `satisfactory (at) josh.tf`.
+
 ## See also
 
 - **[Hyperpipes](https://ficsit.app/mod/Hyperpipes)**: six tiers of pipe plus the Flux, up to 60,000 m³ of fluid a minute.
