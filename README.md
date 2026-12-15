@@ -19,13 +19,13 @@ Erstellt für Satisfactory 1.2.6 (CL520140) Mit SML 3.12.1. Windows client, plus
 
 | Rang | Standard-Geschwindigkeit | Entwicklung (MAM) | Band (Lift kostet doppelt) |
 | --- | --- | --- | --- |
-| Mk.1 | 2,400 / min | 100 Alclad Aluminum Sheet, 100 Aluminum Casing, 50 Computer | 2 Alclad Aluminum Sheet |
-| Mk.2 | 10,000 / min | 50 Supercomputer, 50 Turbo Motor, 50 Fused Modular Frame | 2 Alclad Aluminum Sheet, 1 Heat Sink |
-| Mk.3 | 30,000 / min | 100 Ficsite Trigon, 50 Time Crystal, 25 Superposition Oscillator | 1 Ficsite Trigon, 1 Time Crystal, 1 Heat Sink |
-| Mk.4 | 60,000 / min | 100 SAM Fluctuator, 100 Time Crystal, 50 Cooling System | 1 Ficsite Trigon, 1 Time Crystal, 1 SAM Fluctuator |
-| Mk.5 | 90,000 / min | 100 Dark Matter Crystal, 25 Pressure Conversion Cube, 25 Neural-Quantum Processor | 2 Ficsite Trigon, 1 Time Crystal, 1 Dark Matter Crystal |
-| Mk.6 | 120,000 / min | 50 Singularity Cell, 50 Neural-Quantum Processor, 100 Fused Modular Frame | 2 Ficsite Trigon, 2 Time Crystal, 1 Singularity Cell |
-| Flux | typed in, per run | 200 Time Crystal, 100 Dark Matter Crystal, 50 Superposition Oscillator | 2 Ficsite Trigon, 2 Time Crystal, 2 SAM Fluctuator |
+| Mk.1 | 2,400 / min | 100 Alclad Aluminumblech, 100 Aluminumgehäuse, 50 Computer | 2 Alclad Aluminumblech |
+| Mk.2 | 10,000 / min | 50 Supercomputer, 50 Turbomotor, 50 verschweisster modularer Rahmen | 2 Alclad Aluminumblech, 1 Kühlkörper |
+| Mk.3 | 30,000 / min | 100 Ficsit-Trigon, 50 Zeitkristall, 25 Überlagerungsoszillator | 1 Ficsit-Trigon, 1 Zeitkristall, 1 Kühlkörper |
+| Mk.4 | 60,000 / min | 100 SAM Fluktuator, 100 Zeitkristall, 50 Kühlsysteme | 1 Ficsit-Trigon, 1 Zeitkristall, 1 SAM Fluktuator |
+| Mk.5 | 90,000 / min | 100 Dunkle-Materie-Kristall, 25 Druckumwandlungswürfel, 25 Neural-Quantum Prozessor | 2 Ficsit-Trigon, 1 Zeitkristall, 1 Dunkle-Materie-Kristall |
+| Mk.6 | 120,000 / min | 50 Singularitätszelle, 50 Neural-Quantum Prozessor, 100 verschweisster modularer Rahmen | 2 Ficsit-Trigon, 2 Zeitkristall, 1 Singularitätszelle |
+| Flux | per Eingabe, pro Band | 200 Zeitkristall, 100 Dunkle-Materie-Kristall, 50 Überlagerungsoszillator | 2 Ficsit-Trigon, 2 Zeitkristall, 2 SAM Fluktuator |
 
 Der Schieberegler für jede Stufe reicht von 1.200 bis 120.000 Einheiten pro Minute; die Einstellungen bleiben im Spielstand erhalten. Eine Änderung am Schieberegler wirkt sich auf alle Förderbänder dieser Stufe aus – es sei denn, die Option **„Förderbänder behalten ihre ursprüngliche Platzierungsgeschwindigkeit“** (im selben Menü) ist aktiviert: In diesem Fall behält jedes Förderband die Geschwindigkeit, die für seine Stufe zum Zeitpunkt des Baus galt; eine neue Geschwindigkeit gilt nur für Förderbänder, die erst danach gebaut werden. Bereits platzierte Förderbänder behalten die Geschwindigkeit, die sie zum Zeitpunkt der Aktivierung dieser Option hatten. Änderungen an den Schiebereglern oder der Option werden sofort wirksam.
 
