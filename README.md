@@ -2,56 +2,57 @@
 
 ![Hyperbelt](docs/media/banner.png)
 
-Eine inoffizielle Mod für [Satisfactory](https://www.satisfactorygame.com/). Sie umfasst sechs Stufen von Förderbändern und Liften, deren Geschwindigkeit jeweils pro Spielstand festgelegt werden kann. Hinzu kommt das „Flux“-System, bei dem die Geschwindigkeit individuell eingestellt werden kann – von 1.200 bis zu 120.000 Einheiten pro Minute (240.000 beim Flux-System), ohne dass dabei Gegenstände verloren gehen. Erhältlich über [ficsit.app](https://ficsit.app/mod/Hyperbelt) oder via [GitHub-Releases](https://github.com/josh-tf/hyperbelt/releases/latest).
+An unofficial [Satisfactory](https://www.satisfactorygame.com/) mod. Six tiers of conveyor belt and lift, with the speed of each tier set per save, plus the Flux, whose speed you type into each run: from 1,200 up to 120,000 items a minute (240,000 on the Flux), without losing items. Get it on [ficsit.app](https://ficsit.app/mod/Hyperbelt) or from [GitHub releases](https://github.com/josh-tf/hyperbelt/releases/latest).
 
 ![A Hyperbelt Flux running at 240,000 items a minute](docs/media/flux-240k.jpg)
 
-Erstellt für Satisfactory 1.2.6 (CL520140) Mit SML 3.12.1. Windows client, plus Windows und Linux dedicated servers. Kompatibel mit [Teleport Logistics](https://ficsit.app/mod/TeleportLogistics).
+Built for Satisfactory 1.2.6 (CL520140) with SML 3.12.1. Windows client, plus Windows and Linux dedicated servers. Compatible with [Teleport Logistics](https://ficsit.app/mod/TeleportLogistics).
 
-**Warum keine Gegenstände verloren gehen.** Die meisten Mods für schnellere Förderbänder erhöhen lediglich den Geschwindigkeitswert des Bandes. Ab einer Rate von einigen tausend Gegenständen pro Minute kann ein Objekt innerhalb eines einzelnen Spiel-Frames eine so große Strecke zurücklegen, dass dies vom zugrunde liegenden Mechanismus des Spiels nicht mehr korrekt verarbeitet wird – die Folge: Gegenstände verschwinden, Bänder blockieren oder die am Ende angeschlossenen Maschinen kommen nicht mehr hinterher. „Hyperbelt“ hingegen hält die Geschwindigkeit innerhalb eines sicheren Bereichs: Die Zeitspanne eines Frames wird in mehrere kleine Einzelschritte unterteilt – allerdings nur für die schnellen Förderbänder sowie die daran angeschlossenen Gebäude –, wobei für jeden dieser Schritte der originale Logik-Code des Spiels ausgeführt wird. Kein Gegenstand legt pro Schritt eine größere Strecke zurück, als es bei einem Standard-Förderband der Stufe 6 (Mk.6) der Fall wäre. Da der Rest der Fabrik exakt wie im unmodifizierten Spiel funktioniert, hängt die zusätzliche Rechenlast allein von der Anzahl der schnellen Förderbänder ab – nicht von der Gesamtgröße deiner Fabrik.
+**Why it doesn't lose items.** Most faster-belt mods just raise the belt's speed value. Past a few thousand items a minute, an item can then jump further in one frame than the game's belt code expects, so items go missing, belts jam, or machines at the end can't keep up. Hyperbelt keeps the speed in range instead: it splits each frame into small steps, but only for the fast belts and the buildings on their ends, and runs the game's own belt code for each step. No item ever moves further per step than on a vanilla Mk.6, and the rest of your factory ticks exactly as it does in vanilla, so the cost depends on how many fast belts you have, not how big your factory is.
 
-## Los gehts
+## Get started
 
-1. Erforsche den **Hyperbelt**-Forschungsbaum im MAM, Stufe für Stufe.
-2. Baue ein **Hyperbelt**- oder **Hyperlift**-Element über das Baumenü: Sie verfügen über eigene Abschnitte, die sich hinter denen für Förderbänder (Conveyor Belts) und Förderlifte (Conveyor Lifts) befinden. Möchtest du sie lieber an einem zentralen Ort haben? Gehe im Pausenmenü auf **Mods** > **Hyperbelt** > **Show in the Hyper build menu tab** (Im „Hyper“-Baumenü-Tab anzeigen). Dadurch werden sie in einen eigenen „Hyper“-Tab verschoben, der bei entsprechender Installation auch die „Hyperpipes“ und „Hyperspawner“ enthält.
-3. Um die Geschwindigkeit einer Stufe anzupassen, öffne das Pausenmenü und wähle **Mod Savegame Settings** .
-4. Betrachte ein bereits platziertes **Hyperbelt**- oder **Hyperlift**-Element, um dessen Geschwindigkeit zu sehen.
+1. Research the **Hyperbelt** tree in the MAM, one tier at a time.
+2. Build a **Hyperbelt** or **Hyperlift** from the build menu: they have their own **Hyperbelts** and **Hyperlifts** sections, after Conveyor Belts and Conveyor Lifts. Prefer them in one place? Pause menu > **Mods** > **Hyperbelt** > **Show in the Hyper build menu tab** moves them to their own **Hyper** tab, shared with Hyperpipes and Hyperspawner when installed.
+3. To change a tier's speed, open pause menu > **Session Settings**.
+4. Look at a placed Hyperbelt or Hyperlift to see its speed.
 
-| Rang | Standard-Geschwindigkeit | Entwicklung (MAM) | Band (Lift kostet doppelt) |
+| Tier | Default speed | Research (MAM) | Belt (lift costs double) |
 | --- | --- | --- | --- |
-| Mk.1 | 2,400 / min | 100 Alclad Aluminumblech, 100 Aluminumgehäuse, 50 Computer | 2 Alclad Aluminumblech |
-| Mk.2 | 10,000 / min | 50 Supercomputer, 50 Turbomotor, 50 verschweisster modularer Rahmen | 2 Alclad Aluminumblech, 1 Kühlkörper |
-| Mk.3 | 30,000 / min | 100 Ficsit-Trigon, 50 Zeitkristall, 25 Überlagerungsoszillator | 1 Ficsit-Trigon, 1 Zeitkristall, 1 Kühlkörper |
-| Mk.4 | 60,000 / min | 100 SAM Fluktuator, 100 Zeitkristall, 50 Kühlsysteme | 1 Ficsit-Trigon, 1 Zeitkristall, 1 SAM Fluktuator |
-| Mk.5 | 90,000 / min | 100 Dunkle-Materie-Kristall, 25 Druckumwandlungswürfel, 25 Neural-Quantum Prozessor | 2 Ficsit-Trigon, 1 Zeitkristall, 1 Dunkle-Materie-Kristall |
-| Mk.6 | 120,000 / min | 50 Singularitätszelle, 50 Neural-Quantum Prozessor, 100 verschweisster modularer Rahmen | 2 Ficsit-Trigon, 2 Zeitkristall, 1 Singularitätszelle |
-| Flux | per Eingabe, pro Band | 200 Zeitkristall, 100 Dunkle-Materie-Kristall, 50 Überlagerungsoszillator | 2 Ficsit-Trigon, 2 Zeitkristall, 2 SAM Fluktuator |
+| Mk.1 | 2,400 / min | 100 Alclad Aluminum Sheet, 100 Aluminum Casing, 50 Computer | 2 Alclad Aluminum Sheet |
+| Mk.2 | 10,000 / min | 50 Supercomputer, 50 Turbo Motor, 50 Fused Modular Frame | 2 Alclad Aluminum Sheet, 1 Heat Sink |
+| Mk.3 | 30,000 / min | 100 Ficsite Trigon, 50 Time Crystal, 25 Superposition Oscillator | 1 Ficsite Trigon, 1 Time Crystal, 1 Heat Sink |
+| Mk.4 | 60,000 / min | 100 SAM Fluctuator, 100 Time Crystal, 50 Cooling System | 1 Ficsite Trigon, 1 Time Crystal, 1 SAM Fluctuator |
+| Mk.5 | 90,000 / min | 100 Dark Matter Crystal, 25 Pressure Conversion Cube, 25 Neural-Quantum Processor | 2 Ficsite Trigon, 1 Time Crystal, 1 Dark Matter Crystal |
+| Mk.6 | 120,000 / min | 50 Singularity Cell, 50 Neural-Quantum Processor, 100 Fused Modular Frame | 2 Ficsite Trigon, 2 Time Crystal, 1 Singularity Cell |
+| Flux | typed in, per run | 200 Time Crystal, 100 Dark Matter Crystal, 50 Superposition Oscillator | 2 Ficsite Trigon, 2 Time Crystal, 2 SAM Fluctuator |
 
-Der Schieberegler für jede Stufe reicht von 1.200 bis 120.000 Einheiten pro Minute; die Einstellungen bleiben im Spielstand erhalten. Eine Änderung am Schieberegler wirkt sich auf alle Förderbänder dieser Stufe aus – es sei denn, die Option **„Förderbänder behalten ihre ursprüngliche Platzierungsgeschwindigkeit“** (im selben Menü) ist aktiviert: In diesem Fall behält jedes Förderband die Geschwindigkeit, die für seine Stufe zum Zeitpunkt des Baus galt; eine neue Geschwindigkeit gilt nur für Förderbänder, die erst danach gebaut werden. Bereits platzierte Förderbänder behalten die Geschwindigkeit, die sie zum Zeitpunkt der Aktivierung dieser Option hatten. Änderungen an den Schiebereglern oder der Option werden sofort wirksam.
+Each tier's slider runs from 1,200 to 120,000 items a minute, and the save keeps its settings. Changing a slider changes every belt of that tier, unless **Belts keep the speed they were placed with** is on (same menu): then each belt keeps the speed its tier had when it was built, and a new speed only applies to belts built afterwards. Belts already built keep the speed they have when you turn it on. Sliders and the toggle apply straight away.
 
-Für **„Hyperbelt Flux“** und **„Hyperlift Flux“** gibt es keinen Schieberegler. Interagiere mit einem bereits platzierten Element (über die Interaktionstaste) und gib einen Geschwindigkeitswert ein – bis zu 240.000 Einheiten pro Minute. Alle damit verbundenen „Flux“-Förderbänder und -Lifte übernehmen diese Geschwindigkeit. Mit der Taste „E“ oder „Esc“ lässt sich das Fenster schließen. Ein „Flux“-Element, das an ein bestehendes System angeschlossen wird, übernimmt dessen Geschwindigkeit; wird es separat platziert, startet es mit dem zuletzt eingegebenen Wert. Von einem „Flux“-Förderband können keine Gegenstände manuell per Hand entnommen werden.
+**Hyperbelt Flux and Hyperlift Flux** have no slider. Use a placed one (the interact key) and type a speed, up to 240,000 a minute: every Flux belt and lift joined to it takes that speed. E or Esc closes the window. A Flux built onto a run takes that run's speed; one built on its own starts at the last speed typed in. Items can't be picked off a Flux by hand.
 
-Ein Förderbandsystem, das mit einer Geschwindigkeit von 1.200 Einheiten pro Minute (entspricht dem Standard-Mk.6-Band) oder weniger arbeitet, verhält sich exakt so, wie es das Spiel vorgibt. Dasselbe gilt für schnellere Systeme, bei denen sich die Objekte pro Frame um weniger als einen Meter bewegen (z. B. ein Mk.1-Band bei mehr als ca. 48 FPS). Ein schnelleres System beansprucht – abhängig von seiner Geschwindigkeit – etwas CPU-Leistung des Hosts, solange sich Objekte darauf bewegen; ist das System leer oder durch einen Rückstau blockiert, verursacht es nahezu keine zusätzliche CPU-Last. Der übrige Teil der Fabrik bleibt davon unberührt.
+A belt chain at or below the vanilla Mk.6's 1,200 a minute runs exactly as the game runs it, and so does a faster one on a frame where it moves less than a metre (a Mk.1 above about 48 fps). A faster chain costs the host a little CPU, in proportion to its own speed, while items are moving on it; an empty or backed-up chain costs almost nothing. The rest of the factory is untouched.
 
 **[How it works](https://github.com/josh-tf/hyperbelt/wiki/How-it-works)** · [Report a problem](https://github.com/josh-tf/hyperbelt/issues)
 
-Verwende auf dem Host und den Clients jeweils dieselbe Mod-Version und lege ein Backup der Spielstände an, mit denen du Tests durchführst.
+Use the same mod version on host and clients, and keep a backup of saves you test with.
 
-## Bei der Übersetzung helfen
+## Help translate
 
-Ab Version 0.11.0 passt sich Hyperbelt der Sprache deines Spiels an. Hyperbelt ist in den folgenden Sprachen verfügbar: Englisch, Deutsch, Französisch, Italienisch, Spanisch, brasilianisches Portugiesisch, Polnisch, Russisch, Ukrainisch, Japanisch, Koreanisch sowie vereinfachtes und traditionelles Chinesisch.
+Versions after 0.11.0 follow your game's language. Hyperbelt comes in English, German, French, Italian, Spanish, Brazilian Portuguese, Polish, Russian, Ukrainian, Japanese, Korean, and Simplified and Traditional Chinese.
 
-Da die Übersetzungen mithilfe von KI erstellt wurden, können manche Formulierungen fehlerhaft klingen. Korrekturen sowie Ergänzungen für weitere Sprachen sind jederzeit willkommen:
+The translations are AI-made, so some lines may sound wrong. Fixes and new languages are welcome:
 
-- **Über GitHub:** Bearbeite die Datei für deine Sprache im Ordner [translations](https://github.com/josh-tf/hyperbelt/tree/main/translations) und reiche einen „Pull Request“ ein. Um eine neue Sprache hinzuzufügen, kopiere die Datei `en.po` und fülle die entsprechenden `msgstr`-Felder aus.
-- **Per E-Mail:** Sende den englischen Textabschnitt zusammen mit deinem Verbesserungsvorschlag an `satisfactory (at) josh.tf`.
+- **On GitHub:** edit your language's file in [translations](https://github.com/josh-tf/hyperbelt/tree/main/translations) and open a pull request. For a new language, copy `en.po` and fill in each `msgstr`.
+- **By email:** send the English line and your better version to `satisfactory (at) josh.tf`.
 
-## Siehe auch:
-- **[Hyperpipes](https://ficsit.app/mod/Hyperpipes)** ([GitHub](https://github.com/josh-tf/hyperpipes)): Sechs Rohrleitungsstufen plus „Flux“ – für einen Durchsatz von bis zu 60.000 m³ Flüssigkeit pro Minute.
-- **[Teleport Logistics](https://ficsit.app/mod/TeleportLogistics)** ([GitHub](https://github.com/josh-tf/teleport-logistics)): Transportiere Gegenstände und Flüssigkeiten zwischen weit entfernten Fabriken und reise bequem zwischen deinen Außenposten.
-- **[Hypertweaks](https://ficsit.app/mod/Hypertweaks)** ([GitHub](https://github.com/josh-tf/hypertweaks)): 27 „Quality of Life“-Einstellungen; standardmäßig sind alle deaktiviert, bis du sie aktivierst.
-- **[Hyperdepot](https://ficsit.app/mod/Hyperdepot)** ([GitHub](https://github.com/josh-tf/hyperdepot)): Leite Gegenstände aus dem „Dimensional Depot“ auf Förderbänder; lade sie per Tastendruck hoch oder fülle den Bestand auf.
-- **[Hyperspawner](https://ficsit.app/mod/Hyperspawner)** ([GitHub](https://github.com/josh-tf/hyperspawner)): Erzeuger (Spawner) und Vernichter (Sinks) für Gegenstände und Flüssigkeiten – ideal zu Testzwecken.
+## See also
+
+- **[Hyperpipes](https://ficsit.app/mod/Hyperpipes)** ([GitHub](https://github.com/josh-tf/hyperpipes)): six tiers of pipe plus the Flux, up to 60,000 m³ of fluid a minute.
+- **[Teleport Logistics](https://ficsit.app/mod/TeleportLogistics)** ([GitHub](https://github.com/josh-tf/teleport-logistics)): send items and fluids between distant factories, and travel between your outposts.
+- **[Hypertweaks](https://ficsit.app/mod/Hypertweaks)** ([GitHub](https://github.com/josh-tf/hypertweaks)): 27 quality of life settings, all off until you change one.
+- **[Hyperdepot](https://ficsit.app/mod/Hyperdepot)** ([GitHub](https://github.com/josh-tf/hyperdepot)): put items from the Dimensional Depot onto belts, and upload or restock with a key.
+- **[Hyperspawner](https://ficsit.app/mod/Hyperspawner)** ([GitHub](https://github.com/josh-tf/hyperspawner)): item and fluid spawners and sinks, for testing.
 
 ## Development
 
