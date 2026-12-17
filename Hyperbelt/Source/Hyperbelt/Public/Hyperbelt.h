@@ -17,7 +17,7 @@
 #include "Unlocks/FGUnlockRecipe.h"
 #include "Hyperbelt.generated.h"
 
-/** Heading of the per-save speed settings (pause menu > Session Settings). */
+/** Heading of the per-save speed settings (pause menu > Mod Savegame Settings). */
 UCLASS()
 class HYPERBELT_API UHyperbeltSettingsCategory : public UFGUserSettingCategory
 {

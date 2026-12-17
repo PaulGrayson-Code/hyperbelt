@@ -16,7 +16,7 @@ Six new tiers of conveyor belt and lift, built on the game's Mk.6 with their own
 
 <img alt="Hyperlift Mk.1 to Mk.6 and the Flux, at the same speeds as the belts" src="https://raw.githubusercontent.com/josh-tf/hyperbelt/main/docs/media/lineup-lifts.png" width="860">
 
-- **Six tiers of belt and lift**, each with its own speed slider in pause menu > Session Settings, kept per save.
+- **Six tiers of belt and lift**, each with its own speed slider in pause menu > Mod Savegame Settings, kept per save.
 - **The Flux:** use a placed one and type in a speed, up to 240,000 a minute, for its whole run.
 - **Hyperlifts up to 1,000 m tall** in a single piece. The game's own lifts stop at about 48 m.
 - **Change a tier's speed at any time.** Every belt of that tier follows, unless you turn on **Belts keep the speed they were placed with**.
@@ -37,7 +37,7 @@ Hyperbelt does neither. It steps only the fast belts and the buildings on their 
 
 1. Research **Hyperbelt Mk.1** in the MAM.
 2. Build a Hyperbelt or Hyperlift from the build menu's **Hyperbelts** and **Hyperlifts** sections.
-3. Turn a tier up or down in pause menu > **Session Settings**.
+3. Turn a tier up or down in pause menu > **Mod Savegame Settings**.
 
 Prefer one place for them all? Turn on **Show in the Hyper build menu tab** in pause menu > **Mods** > **Hyperbelt**. It's shared with Hyperpipes and Hyperspawner.
 
