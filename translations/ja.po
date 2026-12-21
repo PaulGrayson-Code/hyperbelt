@@ -57,8 +57,8 @@ msgstr "毎分最大{0}の資源を輸送する。{1}\n設置後に使用する�
 
 #: Hyperbelt.cpp
 msgctxt "Hyperbelt,Info"
-msgid "Transports up to {0} resources per minute. {1}\nSpeed is set per save under Session Settings in the pause menu."
-msgstr "毎分最大{0}の資源を輸送する。{1}\n速度はポーズメニューの「セッション設定」(Session Settings)でセーブごとに設定する。"
+msgid "Transports up to {0} resources per minute. {1}\nSpeed is set per save under Mod Savegame Settings in the pause menu."
+msgstr "毎分最大{0}の資源を輸送する。{1}\n速度はポーズメニューの「セッション設定」(Mod Savegame Settings)でセーブごとに設定する。"
 
 #: Hyperbelt.cpp
 msgctxt "Hyperbelt,BoxNow"
@@ -152,8 +152,8 @@ msgstr "Hyperlift"
 
 #: Hyperbelt.cpp
 msgctxt "Hyperbelt,ResearchTreeAfter"
-msgid "Conveyor belts and lifts far faster than Mk.6. Speeds are set per save under Session Settings in the pause menu."
-msgstr "Mk.6よりはるかに速いコンベア・ベルトとコンベア・リフト。速度はポーズメニューの「セッション設定」(Session Settings)でセーブごとに設定する。"
+msgid "Conveyor belts and lifts far faster than Mk.6. Speeds are set per save under Mod Savegame Settings in the pause menu."
+msgstr "Mk.6よりはるかに速いコンベア・ベルトとコンベア・リフト。速度はポーズメニューの「セッション設定」(Mod Savegame Settings)でセーブごとに設定する。"
 
 #: Hyperbelt.cpp
 msgctxt "Hyperbelt,HyperTab"

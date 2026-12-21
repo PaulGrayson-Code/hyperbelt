@@ -57,8 +57,8 @@ msgstr "Транспортує до {0} ресурсів за хвилину. {1
 
 #: Hyperbelt.cpp
 msgctxt "Hyperbelt,Info"
-msgid "Transports up to {0} resources per minute. {1}\nSpeed is set per save under Session Settings in the pause menu."
-msgstr "Транспортує до {0} ресурсів за хвилину. {1}\nШвидкість задається для кожного збереження в налаштуваннях сесії (Session Settings) в меню паузи."
+msgid "Transports up to {0} resources per minute. {1}\nSpeed is set per save under Mod Savegame Settings in the pause menu."
+msgstr "Транспортує до {0} ресурсів за хвилину. {1}\nШвидкість задається для кожного збереження в налаштуваннях сесії (Mod Savegame Settings) в меню паузи."
 
 #: Hyperbelt.cpp
 msgctxt "Hyperbelt,BoxNow"
@@ -152,8 +152,8 @@ msgstr "Підіймачі Hyperlift"
 
 #: Hyperbelt.cpp
 msgctxt "Hyperbelt,ResearchTreeAfter"
-msgid "Conveyor belts and lifts far faster than Mk.6. Speeds are set per save under Session Settings in the pause menu."
-msgstr "Конвеєрні стрічки й підіймачі, значно швидші за Mk.6. Швидкість задається для кожного збереження в налаштуваннях сесії (Session Settings) в меню паузи."
+msgid "Conveyor belts and lifts far faster than Mk.6. Speeds are set per save under Mod Savegame Settings in the pause menu."
+msgstr "Конвеєрні стрічки й підіймачі, значно швидші за Mk.6. Швидкість задається для кожного збереження в налаштуваннях сесії (Mod Savegame Settings) в меню паузи."
 
 #: Hyperbelt.cpp
 msgctxt "Hyperbelt,HyperTab"

@@ -57,8 +57,8 @@ msgstr "Transporta até {0} recursos por minuto. {1}\nInteraja com uma já const
 
 #: Hyperbelt.cpp
 msgctxt "Hyperbelt,Info"
-msgid "Transports up to {0} resources per minute. {1}\nSpeed is set per save under Session Settings in the pause menu."
-msgstr "Transporta até {0} recursos por minuto. {1}\nA velocidade é definida para cada jogo salvo em Configurações da sessão (Session Settings), no menu de pausa."
+msgid "Transports up to {0} resources per minute. {1}\nSpeed is set per save under Mod Savegame Settings in the pause menu."
+msgstr "Transporta até {0} recursos por minuto. {1}\nA velocidade é definida para cada jogo salvo em Configurações da sessão (Mod Savegame Settings), no menu de pausa."
 
 #: Hyperbelt.cpp
 msgctxt "Hyperbelt,BoxNow"
@@ -152,8 +152,8 @@ msgstr "Hyperlifts"
 
 #: Hyperbelt.cpp
 msgctxt "Hyperbelt,ResearchTreeAfter"
-msgid "Conveyor belts and lifts far faster than Mk.6. Speeds are set per save under Session Settings in the pause menu."
-msgstr "Esteiras de transporte e verticais muito mais rápidas que as Mk.6. As velocidades são definidas para cada jogo salvo em Configurações da sessão (Session Settings), no menu de pausa."
+msgid "Conveyor belts and lifts far faster than Mk.6. Speeds are set per save under Mod Savegame Settings in the pause menu."
+msgstr "Esteiras de transporte e verticais muito mais rápidas que as Mk.6. As velocidades são definidas para cada jogo salvo em Configurações da sessão (Mod Savegame Settings), no menu de pausa."
 
 #: Hyperbelt.cpp
 msgctxt "Hyperbelt,HyperTab"

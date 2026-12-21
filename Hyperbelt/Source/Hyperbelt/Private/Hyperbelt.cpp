@@ -89,7 +89,7 @@ class FHyperbeltModule : public FDefaultGameModuleImpl
         LOCTABLE_NEW("Hyperbelt", "Hyperbelt");
         LOCTABLE_SETSTRING("Hyperbelt", "ResearchTree", "Hyperbelt");
         LOCTABLE_SETSTRING("Hyperbelt", "ResearchTreeBefore", "Conveyor belts and lifts far faster than Mk.6.");
-        LOCTABLE_SETSTRING("Hyperbelt", "ResearchTreeAfter", "Conveyor belts and lifts far faster than Mk.6. Speeds are set per save under Session Settings in the pause menu.");
+        LOCTABLE_SETSTRING("Hyperbelt", "ResearchTreeAfter", "Conveyor belts and lifts far faster than Mk.6. Speeds are set per save under Mod Savegame Settings in the pause menu.");
     }
     virtual void ShutdownModule() override { FStringTableRegistry::Get().UnregisterStringTable("Hyperbelt"); }
 };
@@ -1011,7 +1011,7 @@ void UHyperbeltGameInstanceModule::DispatchLifecycleEvent(ELifecyclePhase Phase)
 {
     if (Phase == ELifecyclePhase::INITIALIZATION)
     {
-        // One slider per tier under pause menu > Session Settings (and on the new game screen); SML stores them in the save.
+        // One slider per tier under pause menu > Mod Savegame Settings (and on the new game screen); SML stores them in the save.
         // Registered by Super below.
         auto *Keep = NewObject<USMLSessionSetting>(this, TEXT("KeepPlacedSpeed"));
         Keep->StrId = KeepKey;
@@ -1222,7 +1222,7 @@ void ApplySpeeds(const float (&Wanted)[Tiers])
                 FText::Format(bFlux ? NSLOCTEXT("Hyperbelt", "InfoFlux", "Transports up to {0} resources per minute. {1}\n"
                                                                          "Use a placed one to type in the speed of its whole run.")
                                     : NSLOCTEXT("Hyperbelt", "Info", "Transports up to {0} resources per minute. {1}\n"
-                                                                     "Speed is set per save under Session Settings in the pause menu."),
+                                                                     "Speed is set per save under Mod Savegame Settings in the pause menu."),
                               FText::AsNumber(FMath::RoundToInt(PerMinute)), Part.Use);
             UObject *Defaults = Buildable->GetDefaultObject();
             GiveBuildEffect(Buildable);
